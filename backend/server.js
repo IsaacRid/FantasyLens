@@ -4,6 +4,10 @@ const cors = require(`cors`);
 const app = express();
 app.use(express.json())
 
+const corsOptions = {
+    origin: "http"
+}
+
 HTTP_PORT = process.env.HTTP_PORT || 3000
 
 app.listen(HTTP_PORT, () => {
